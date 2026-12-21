@@ -57,6 +57,9 @@ nav a:hover{background:var(--grid)}
     <div class="links">
       <a href="#research">Papers</a>
       <a href="#cv">CV</a>
+      <a href="https://scholar.google.com/citations?user=8PTUtHsAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://economia.uniroma2.it/en/def/faculty/897/brunetti-celso">Tor Vergata page</a>
+      <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=202578">SSRN</a>
       <a href="https://ideas.repec.org/e/pbr67.html">RePEc</a>
       <a href="https://www.federalreserve.gov/econres/celso-brunetti.htm">Fed profile</a>
     </div>
@@ -98,12 +101,13 @@ nav a:hover{background:var(--grid)}
 .papers .m{color:var(--soft);font-size:15px}
 .papers .j{font-style:italic;color:var(--ink)}
 .tag{display:inline-block;font-size:13px;border-radius:6px;padding:1px 7px;margin:6px 6px 0 0;background:var(--grid);color:var(--soft)}
+.papers .t a{color:var(--ink);text-decoration-color:var(--pen);text-underline-offset:3px}.papers .t a:hover{color:var(--pen)}.ssrn{font-size:12px;font-weight:600;color:var(--pen);border:1px solid var(--pen);border-radius:5px;padding:0 5px;margin-left:4px;vertical-align:2px}
 .award{color:var(--red);font-weight:600;font-size:14px}
 .empty{color:var(--soft);font-style:italic}
 </style>
 <section id="research"><div class="wrap">
   <h2>Research</h2>
-  <p class="lead">Published papers, working papers and work in progress. Filter by topic. Links to the papers will go here as they are added.</p>
+  <p class="lead">Work in progress, recent working papers and published papers. Filter by topic. Links to the papers will go here as they are added.</p>
   <div class="filters" id="filters" role="group" aria-label="Filter papers by topic"></div>
   <div id="papers"></div>
 </div></section>
@@ -190,7 +194,7 @@ footer{border-top:2px dashed var(--line);padding:28px 0 40px;color:var(--soft);f
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
 <footer><div class="wrap">
-  <div>Celso Brunetti · Department of Economics and Finance, University of Rome Tor Vergata · celso.brunetti@uniroma2.it</div>
+  <div>Celso Brunetti · <a href="https://economia.uniroma2.it/en/def/faculty/897/brunetti-celso">Department of Economics and Finance, University of Rome Tor Vergata</a> · celso.brunetti@uniroma2.it</div>
   <div class="hand" style="font-size:20px">No regressions were harmed in the making of this website.</div>
 </div></footer>
 
@@ -226,16 +230,16 @@ const P=[
  ["oth","Analyzing State Resilience to Weather and Climate Disasters","B. Dennis, G. Kotta, A. Smith","FEDS Notes, Federal Reserve Board","2023",["cl"]],
  ["oth","Climate Change and Financial Stability","B. Dennis, D. Gates, D. Hancock, D. Ignell, E.K. Kiser, G. Kotta, A. Kovner, R.J. Rosen, N.K. Tabor","FEDS Notes, Federal Reserve Board","2021",["cl","fs"]],
  ["oth","Visual Analytics for Network-Based Market Surveillance","S. Mankad, G. Michailidis","Proceedings of the SIGMOD Data Science for Macro Modeling Workshop","2014",["net","mic"]],
- ["wp","Reasons Behind Words: OPEC Narratives and the Oil Market","M. Joët, V. Mignon","Working paper","",["com"],"OPEC Award for the Best Energy Research Paper, 2025"],
- ["wp","Bank Regulation and the Rise of Nonbank Intermediation","C. Frei","Working paper","",["fs","bank"]],
- ["wp","Does Banking Consolidation Harm Households?","J. Harris, I. Spyridopoulos","Working paper","",["bank"]],
- ["wp","Interconnectedness in the Corporate Bond Market","M. Carl, C-H. Shin, C. Scotti","Working paper","",["net","fs"]],
- ["wp","Bayesian Semi-Non-Negative Matrix Factorization: A Technique for Estimating Bank Holdings and Systemic Risk","J. Harris, S. Mankad","Working paper","",["fs","bank"]],
+ ["wp","Reasons Behind Words: OPEC Narratives and the Oil Market","M. Joët, V. Mignon","Working paper","",["com"],"OPEC Award for the Best Energy Research Paper, 2025","4745744"],
+ ["wp","Bank Regulation and the Rise of Nonbank Intermediation","C. Frei","Working paper","",["fs","bank"],"","6851102"],
+ ["wp","Does Banking Consolidation Harm Households?","J. Harris, I. Spyridopoulos","Working paper","",["bank"],"","6851099"],
+ ["wp","Interconnectedness in the Corporate Bond Market","M. Carl, J. Gerszten, C. Scotti, C-H. Shin","Working paper","",["net","fs"],"","4821510"],
+ ["wp","Bayesian Semi-Non-Negative Matrix Factorization: A Technique for Estimating Bank Holdings and Systemic Risk","J. Harris, S. Mankad","Working paper","",["fs","bank"],"","3246216"],
  ["wip","Climate Risk Networks and Banks' Exposures","B. Dennis, G. Kotta, C. Norris","Work in progress","",["cl","net","bank"]],
  ["wip","Forecasting Bank Stress Tests","J. Harris, S. Mankad","Work in progress","",["fs","bank"]],
  ["wip","Estimating Kyle's Model","G. Trovato, T. Tuzun","Work in progress","",["mic"]]
 ];
-const G=[["pub","Published papers"],["oth","Other publications, book chapters and policy notes"],["wp","Working papers"],["wip","Work in progress"]];
+const G=[["wip","Work in progress"],["wp","Recent working papers"],["pub","Published papers"],["oth","Other publications, book chapters and policy notes"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cur="all";
 const fl=document.getElementById("filters");
@@ -243,14 +247,14 @@ fl.innerHTML=[["all","All topics"],...Object.entries(T)].map(([k,v])=>`<button d
 function draw(){
   document.getElementById("papers").innerHTML=G.map(([g,name])=>{
     const L=P.filter(p=>p[0]===g&&(cur==="all"||p[5].includes(cur)));
-    return `<div class="group"><h3>${esc(name)} <span>${L.length}</span></h3>`+(L.length?`<ul class="papers">${L.map(p=>`<li><div class="t">${esc(p[1])}</div><div class="m">with ${esc(p[2])} · <span class="j">${esc(p[3])}</span>${p[4]?`, ${esc(p[4])}`:""}</div>${p[6]?`<div class="award">${esc(p[6])}</div>`:""}<div>${p[5].map(t=>`<span class="tag">${esc(T[t])}</span>`).join("")}</div></li>`).join("")}</ul>`:`<p class="empty">Nothing here on this topic. Yet.</p>`)+`</div>`;
+    return `<div class="group"><h3>${esc(name)} <span>${L.length}</span></h3>`+(L.length?`<ul class="papers">${L.map(p=>`<li><div class="t">${p[7]?`<a href="https://papers.ssrn.com/abstract=${esc(p[7])}">${esc(p[1])}</a> <span class="ssrn">SSRN</span>`:esc(p[1])}</div><div class="m">with ${esc(p[2])} · <span class="j">${esc(p[3])}</span>${p[4]?`, ${esc(p[4])}`:""}</div>${p[6]?`<div class="award">${esc(p[6])}</div>`:""}<div>${p[5].map(t=>`<span class="tag">${esc(T[t])}</span>`).join("")}</div></li>`).join("")}</ul>`:`<p class="empty">Nothing here on this topic. Yet.</p>`)+`</div>`;
   }).join("");
 }
 fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
 draw();
 
 const C=[
- ["Econometrics","University of Rome Tor Vergata","2026 –","Slides, problem sets and exam info coming soon.",true],
+ ["Climate Risk and Financial Stability","University of Rome Tor Vergata · M.Sc. in Finance and Banking (6 CFU)","2026/27","Slides, problem sets and exam info coming soon.",true],
  ["Introductory Financial Econometrics","Bocconi University · undergraduate, co-taught with C. A. Favero","2017/18"],
  ["Financial Risk Management","Johns Hopkins · M.Sc. in Finance","2003 – 2011"],
  ["Derivatives","Johns Hopkins · M.Sc. in Finance","2003 – 2011"],
@@ -278,7 +282,9 @@ const R=[
  ["https://xkcd.com/882/","xkcd: Significant (the jelly bean study, and the reason the machine on the left exists)"],
  ["https://xkcd.com/2048/","xkcd: Curve-Fitting"],
  ["https://xkcd.com/1725/","xkcd: Linear Regression"],
- ["https://www.gocomics.com/calvinandhobbes","Calvin and Hobbes, the best mathematician who never did his homework"]
+ ["https://www.gocomics.com/calvinandhobbes/1991/03/06","Calvin and Hobbes: the math atheist (6 March 1991). Calvin argues that math must be taken on faith, so he should be excused from it. A classic for every first lecture."],
+ ["https://www.gocomics.com/calvinandhobbes/1992/11/25","Calvin and Hobbes: slide rules, calculators and why math should be left to machines (25 November 1992)"],
+ ["https://www.gocomics.com/calvinandhobbes","More Calvin and Hobbes, the best mathematician who never did his homework"]
 ];
 document.getElementById("reads").innerHTML=R.map(r=>`<li><a href="${r[0]}">${esc(r[1])}</a></li>`).join("");
 
@@ -310,5 +316,6 @@ const dots=[[95,320],[120,300],[150,312],[170,285],[200,280],[215,262],[240,268]
 document.getElementById("dots").innerHTML=dots.map(([x,y])=>`<circle cx="${x}" cy="${y+((x*7)%11)-5}" r="6"/>`).join("");
 }
 </script>
+<script data-goatcounter="https://celsobrunetti.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
