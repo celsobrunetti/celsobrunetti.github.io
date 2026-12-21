@@ -107,7 +107,7 @@ nav a:hover{background:var(--grid)}
 </style>
 <section id="research"><div class="wrap">
   <h2>Research</h2>
-  <p class="lead">Work in progress, recent working papers and published papers. Filter by topic. Links to the papers will go here as they are added.</p>
+  <p class="lead">Work in progress, recent working papers and published papers. Filter by topic. Click a title to read the abstract: published papers link to the journal, working papers to SSRN.</p>
   <div class="filters" id="filters" role="group" aria-label="Filter papers by topic"></div>
   <div id="papers"></div>
 </div></section>
@@ -203,33 +203,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 const T={net:"Networks",fs:"Financial stability",cl:"Climate",com:"Commodities",vol:"Volatility & time series",mic:"Microstructure & trading",bank:"Banking & credit"};
 const P=[
  // [group, title, coauthors, outlet, year, tags, note]
- ["pub","Measuring Interest Rate Risk Management by Financial Institutions","N. Foley-Fisher, S. Verani","Review of Asset Pricing Studies","2026",["fs","bank"]],
- ["pub","The Role of Networks in Loan Syndicate Markets","J. Harris, I. Spyridopoulos, M. Zekhnini","Management Science 72(6), 5463–5489","2026",["net","bank"]],
- ["pub","Mortgage Rates and Credit Risk: Evidence from Mortgage Pools","G. Antinolfi, J. Im","European Financial Management 30(5), 2658–2681","2024",["bank"]],
- ["pub","Networks, Interconnectedness, and Interbank Information Asymmetry","J. Harris, S. Mankad","Journal of Financial Stability 67","2023",["net","fs","bank"]],
- ["pub","The Urgency to Borrow in the Interbank Market","J. Harris, S. Mankad","Economics Letters 221","2022",["net","bank"]],
- ["pub","Sidedness in the Interbank Market","J. Harris, S. Mankad","Journal of Financial Markets 59","2022",["net","bank"]],
- ["pub","Managing Counterparty Risk in OTC Markets","A. Capponi, C. Frei","Journal of Financial and Quantitative Analysis 57(3), 1058–1082","2022",["fs"]],
- ["pub","High Frequency Traders and the Price Process","Y. Aït-Sahalia","Journal of Econometrics 217, 20–45","2020",["mic"]],
- ["pub","Interconnectedness in the Interbank Market","J. Harris, S. Mankad, G. Michailidis","Journal of Financial Economics 133, 520–538","2019",["net","fs","bank"]],
- ["pub","Economic Volatility and Financial Markets: The Case of Mortgage-Backed Securities","G. Antinolfi","Financial Markets, Institutions & Instruments 28, 85–113","2019",["vol","bank"]],
- ["pub","Trading Networks","L. Adamic, J. Harris, A. Kirilenko","Econometrics Journal 20, 129–149","2017",["net","mic"]],
- ["pub","Speculators, Prices, and Market Volatility","B. Büyükşahin, J. Harris","Journal of Financial and Quantitative Analysis 51, 1545–1574","2016",["com","vol"]],
- ["pub","Commodity Index Trading and Hedging Costs","D. Reiffen","Journal of Financial Markets 21, 153–180","2014",["com","mic"]],
- ["pub","OPEC Fair Price Pronouncements and the Market Price of Crude Oil","B. Büyükşahin, M. Robe, K. Soneson","The Energy Journal 34(4), 79–108","2013",["com"]],
- ["pub","Herding and Speculation in the Crude Oil Market","B. Büyükşahin, J. Harris","The Energy Journal 34(3), 83–104","2013",["com","mic"]],
- ["pub","Coevolution of Network Structure and Content","L. Gong, C-Y. Teng, A. Livne, L. Adamic","WebSci","2011",["net"]],
- ["pub","Effects of Central Bank Intervention on the Interbank Market during the Subprime Crisis","M. di Filippo, J. Harris","Review of Financial Studies 24(6), 2053–2083","2011",["fs","bank"]],
- ["pub","Markov Switching GARCH Models of Currency Turmoil in Southeast Asia","R. Mariano, C. Scotti, A. Tan","Emerging Markets Review 9, 104–128","2008",["vol"]],
- ["pub","Time Series Modeling of Daily Log-Price Ranges for CHF/USD and USD/GBP","P. Lildholdt","Journal of Derivatives 15(2), 39–59","2007",["vol"]],
- ["pub","Bivariate FIGARCH and Fractional Cointegration","C. Gilbert","Journal of Empirical Finance 7, 509–530","2000",["vol"]],
- ["pub","Metals Price Volatility, 1972–95","C. Gilbert","Resources Policy 21, 237–254","1995",["com","vol"]],
- ["oth","Climate-related Financial Stability Risks for the United States: Methods and Applications","M. Crosignani, B. Dennis, G. Kotta, D. Morgan, C. Shin, I. Zer Boudet","Economic Policy Review 30, Federal Reserve Bank of New York","2024",["cl","fs"]],
- ["oth","Crude Oil Price Movements and Institutional Traders","J. Harris, B. Büyükşahin","Commodities 3(1), 75–97","2024",["com"]],
- ["oth","Climate-related Physical Risks and the Financial Sector (book chapter)","B. Dennis, G. Kotta, C.C. Norris","Handbook of Climate Change and Financial Markets, ed. G. M. Caporale","2026",["cl","fs"]],
- ["oth","Analyzing State Resilience to Weather and Climate Disasters","B. Dennis, G. Kotta, A. Smith","FEDS Notes, Federal Reserve Board","2023",["cl"]],
- ["oth","Climate Change and Financial Stability","B. Dennis, D. Gates, D. Hancock, D. Ignell, E.K. Kiser, G. Kotta, A. Kovner, R.J. Rosen, N.K. Tabor","FEDS Notes, Federal Reserve Board","2021",["cl","fs"]],
- ["oth","Visual Analytics for Network-Based Market Surveillance","S. Mankad, G. Michailidis","Proceedings of the SIGMOD Data Science for Macro Modeling Workshop","2014",["net","mic"]],
+ ["pub","Measuring Interest Rate Risk Management by Financial Institutions","N. Foley-Fisher, S. Verani","Review of Asset Pricing Studies","2026",["fs","bank"],"","https://sfs.org/raps-forthcoming-2/"],
+ ["pub","The Role of Networks in Loan Syndicate Markets","J. Harris, I. Spyridopoulos, M. Zekhnini","Management Science 72(6), 5463–5489","2026",["net","bank"],"","https://doi.org/10.1287/mnsc.2024.06313"],
+ ["pub","Mortgage Rates and Credit Risk: Evidence from Mortgage Pools","G. Antinolfi, J. Im","European Financial Management 30(5), 2658–2681","2024",["bank"],"","https://doi.org/10.1111/eufm.12486"],
+ ["pub","Networks, Interconnectedness, and Interbank Information Asymmetry","J. Harris, S. Mankad","Journal of Financial Stability 67","2023",["net","fs","bank"],"","https://doi.org/10.1016/j.jfs.2023.101163"],
+ ["pub","The Urgency to Borrow in the Interbank Market","J. Harris, S. Mankad","Economics Letters 221","2022",["net","bank"],"","https://doi.org/10.1016/j.econlet.2022.110900"],
+ ["pub","Sidedness in the Interbank Market","J. Harris, S. Mankad","Journal of Financial Markets 59","2022",["net","bank"],"","https://doi.org/10.1016/j.finmar.2021.100663"],
+ ["pub","Managing Counterparty Risk in OTC Markets","A. Capponi, C. Frei","Journal of Financial and Quantitative Analysis 57(3), 1058–1082","2022",["fs"],"","https://doi.org/10.1017/S0022109021000491"],
+ ["pub","High Frequency Traders and the Price Process","Y. Aït-Sahalia","Journal of Econometrics 217, 20–45","2020",["mic"],"","https://doi.org/10.1016/j.jeconom.2019.11.005"],
+ ["pub","Interconnectedness in the Interbank Market","J. Harris, S. Mankad, G. Michailidis","Journal of Financial Economics 133, 520–538","2019",["net","fs","bank"],"","https://doi.org/10.1016/j.jfineco.2019.02.006"],
+ ["pub","Economic Volatility and Financial Markets: The Case of Mortgage-Backed Securities","G. Antinolfi","Financial Markets, Institutions & Instruments 28, 85–113","2019",["vol","bank"],"","https://doi.org/10.1111/fmii.12107"],
+ ["pub","Trading Networks","L. Adamic, J. Harris, A. Kirilenko","Econometrics Journal 20, 129–149","2017",["net","mic"],"","https://doi.org/10.1111/ectj.12090"],
+ ["pub","Speculators, Prices, and Market Volatility","B. Büyükşahin, J. Harris","Journal of Financial and Quantitative Analysis 51, 1545–1574","2016",["com","vol"],"","https://doi.org/10.1017/S0022109016000569"],
+ ["pub","Commodity Index Trading and Hedging Costs","D. Reiffen","Journal of Financial Markets 21, 153–180","2014",["com","mic"],"","https://doi.org/10.1016/j.finmar.2014.08.001"],
+ ["pub","OPEC Fair Price Pronouncements and the Market Price of Crude Oil","B. Büyükşahin, M. Robe, K. Soneson","The Energy Journal 34(4), 79–108","2013",["com"],"","https://doi.org/10.5547/01956574.34.4.5"],
+ ["pub","Herding and Speculation in the Crude Oil Market","B. Büyükşahin, J. Harris","The Energy Journal 34(3), 83–104","2013",["com","mic"],"","https://doi.org/10.5547/01956574.34.3.5"],
+ ["pub","Coevolution of Network Structure and Content","L. Gong, C-Y. Teng, A. Livne, L. Adamic","Proceedings of the ACM Web Science Conference (WebSci '12)","2012",["net"],"","https://doi.org/10.1145/2380718.2380756"],
+ ["pub","Effects of Central Bank Intervention on the Interbank Market during the Subprime Crisis","M. di Filippo, J. Harris","Review of Financial Studies 24(6), 2053–2083","2011",["fs","bank"],"","https://doi.org/10.1093/rfs/hhq123"],
+ ["pub","Markov Switching GARCH Models of Currency Turmoil in Southeast Asia","R. Mariano, C. Scotti, A. Tan","Emerging Markets Review 9, 104–128","2008",["vol"],"","https://doi.org/10.1016/j.ememar.2008.02.005"],
+ ["pub","Time Series Modeling of Daily Log-Price Ranges for CHF/USD and USD/GBP","P. Lildholdt","Journal of Derivatives 15(2), 39–59","2007",["vol"],"","https://doi.org/10.3905/jod.2007.699045"],
+ ["pub","Bivariate FIGARCH and Fractional Cointegration","C. Gilbert","Journal of Empirical Finance 7, 509–530","2000",["vol"],"","https://doi.org/10.1016/S0927-5398(00)00021-9"],
+ ["pub","Metals Price Volatility, 1972–95","C. Gilbert","Resources Policy 21, 237–254","1995",["com","vol"],"","https://doi.org/10.1016/0301-4207(96)85057-4"],
+ ["oth","Climate-related Financial Stability Risks for the United States: Methods and Applications","M. Crosignani, B. Dennis, G. Kotta, D. Morgan, C. Shin, I. Zer Boudet","Economic Policy Review 30, Federal Reserve Bank of New York","2024",["cl","fs"],"","https://doi.org/10.59576/epr.30.1.1-37"],
+ ["oth","Crude Oil Price Movements and Institutional Traders","J. Harris, B. Büyükşahin","Commodities 3(1), 75–97","2024",["com"],"","https://doi.org/10.3390/commodities3010006"],
+ ["oth","Climate-related Physical Risks and the Financial Sector (book chapter)","B. Dennis, G. Kotta, C.C. Norris","Handbook of Climate Change and Financial Markets, ed. G. M. Caporale","2026",["cl","fs"],"","https://econpapers.repec.org/RePEc:elg:eechap:23637_5"],
+ ["oth","Analyzing State Resilience to Weather and Climate Disasters","B. Dennis, G. Kotta, A. Smith","FEDS Notes, Federal Reserve Board","2023",["cl"],"","https://doi.org/10.17016/2380-7172.3342"],
+ ["oth","Climate Change and Financial Stability","B. Dennis, D. Gates, D. Hancock, D. Ignell, E.K. Kiser, G. Kotta, A. Kovner, R.J. Rosen, N.K. Tabor","FEDS Notes, Federal Reserve Board","2021",["cl","fs"],"","https://doi.org/10.17016/2380-7172.2893"],
+ ["oth","Visual Analytics for Network-Based Market Surveillance","S. Mankad, G. Michailidis","Proceedings of the SIGMOD Data Science for Macro Modeling Workshop","2014",["net","mic"],"","https://doi.org/10.1145/2630729.2630734"],
  ["wp","Reasons Behind Words: OPEC Narratives and the Oil Market","M. Joët, V. Mignon","Working paper","",["com"],"OPEC Award for the Best Energy Research Paper, 2025","4745744"],
  ["wp","Bank Regulation and the Rise of Nonbank Intermediation","C. Frei","Working paper","",["fs","bank"],"","6851102"],
  ["wp","Does Banking Consolidation Harm Households?","J. Harris, I. Spyridopoulos","Working paper","",["bank"],"","6851099"],
@@ -247,7 +247,7 @@ fl.innerHTML=[["all","All topics"],...Object.entries(T)].map(([k,v])=>`<button d
 function draw(){
   document.getElementById("papers").innerHTML=G.map(([g,name])=>{
     const L=P.filter(p=>p[0]===g&&(cur==="all"||p[5].includes(cur)));
-    return `<div class="group"><h3>${esc(name)} <span>${L.length}</span></h3>`+(L.length?`<ul class="papers">${L.map(p=>`<li><div class="t">${p[7]?`<a href="https://papers.ssrn.com/abstract=${esc(p[7])}">${esc(p[1])}</a> <span class="ssrn">SSRN</span>`:esc(p[1])}</div><div class="m">with ${esc(p[2])} · <span class="j">${esc(p[3])}</span>${p[4]?`, ${esc(p[4])}`:""}</div>${p[6]?`<div class="award">${esc(p[6])}</div>`:""}<div>${p[5].map(t=>`<span class="tag">${esc(T[t])}</span>`).join("")}</div></li>`).join("")}</ul>`:`<p class="empty">Nothing here on this topic. Yet.</p>`)+`</div>`;
+    return `<div class="group"><h3>${esc(name)} <span>${L.length}</span></h3>`+(L.length?`<ul class="papers">${L.map(p=>`<li><div class="t">${p[7]?(p[7].startsWith("http")?`<a href="${esc(p[7])}">${esc(p[1])}</a>`:`<a href="https://papers.ssrn.com/abstract=${esc(p[7])}">${esc(p[1])}</a> <span class="ssrn">SSRN</span>`):esc(p[1])}</div><div class="m">with ${esc(p[2])} · <span class="j">${esc(p[3])}</span>${p[4]?`, ${esc(p[4])}`:""}</div>${p[6]?`<div class="award">${esc(p[6])}</div>`:""}<div>${p[5].map(t=>`<span class="tag">${esc(T[t])}</span>`).join("")}</div></li>`).join("")}</ul>`:`<p class="empty">Nothing here on this topic. Yet.</p>`)+`</div>`;
   }).join("");
 }
 fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
