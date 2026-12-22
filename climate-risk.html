@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate Risk and Financial Stability · Celso Brunetti</title>
+<meta name="claude:search" content="Course page for an MSc course on climate risk and financial stability, styled as a graph-paper notebook. Shows the course profile, assessment weights, learning outcomes, a six-week plan with expandable lecture details, the student project, data sources and the reading list, with a link to the full syllabus PDF.">
+<meta name="description" content="Climate Risk and Financial Stability, MSc Finance and Banking, University of Rome Tor Vergata. Instructor: Celso Brunetti. Preliminary syllabus, lecture plan and readings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fcfcf9,#14171c);--grid:light-dark(#dfe8f2,#20262e);--ink:light-dark(#1b2230,#e8ebf0);--soft:light-dark(#566074,#a3acba);--pen:light-dark(#1f4fbf,#8fb2ff);--red:light-dark(#d8333a,#ff6b70);--card:light-dark(#ffffff,#1b1f26);--line:light-dark(#d5dbe4,#2d3440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4.5vw,40px)}
+a{color:var(--pen)}
+.hand{font-family:Caveat,cursive;color:var(--red)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:52px 0;border-top:2px dashed var(--line)}
+.lead{color:var(--soft);max-width:70ch;margin:10px 0 24px}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Fraunces,serif;font-size:20px;margin-right:auto}
+nav b a{color:var(--ink);text-decoration:none}
+nav a{text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-weight:500}
+nav a:hover{background:var(--grid)}
+</style>
+<nav><div class="wrap"><b><a href="index.html">C. Brunetti</a></b><a href="#plan">Lectures</a><a href="#project">Project</a><a href="#readings">Readings</a><a href="index.html#teaching">All teaching</a></div></nav>
+
+<style>
+.hero{padding:44px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800}
+.hero .sub{font-size:19px;font-weight:500;margin:14px 0 4px}
+.hero p{max-width:62ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btns a{border:2px solid var(--ink);border-radius:10px;padding:10px 16px;text-decoration:none;color:var(--ink);font-weight:600;background:var(--card)}
+.btns a.main{background:var(--ink);color:var(--bg)}
+.draft{display:inline-block;margin-top:16px;font-size:24px;transform:rotate(-1.5deg)}
+.glance{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:22px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.nums b{display:block;font-family:Fraunces,serif;font-size:clamp(30px,5vw,42px);line-height:1}
+.nums span{font-size:14px;color:var(--soft)}
+.grade{margin-top:20px}
+.grade h3{font-size:18px;margin-bottom:8px}
+.bar{display:flex;height:40px;border-radius:8px;overflow:hidden;font-size:14px;font-weight:600}
+.bar div{display:flex;align-items:center;justify-content:center;color:#fff;padding:0 6px;text-align:center;line-height:1.1}
+.legend{font-size:14px;color:var(--soft);margin-top:8px}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="hand" style="font-size:24px">MSc Finance and Banking · University of Rome Tor Vergata · preliminary syllabus</div>
+    <h1>Climate Risk and Financial Stability</h1>
+    <div class="sub">Instructor: Celso Brunetti · taught in English</div>
+    <p>How physical climate hazards and the transition to a low-carbon economy affect asset prices, banks, insurers, financial networks and financial stability. Each topic moves from an economic question to a theoretical mechanism, a quantitative or econometric method, and an empirical application. The emphasis is financial risk and its amplification, not a general introduction to sustainability or ESG investing.</p>
+    <div class="btns"><a class="main" href="Climate_Risk_Syllabus.pdf">Preliminary syllabus (PDF)</a><a href="#plan">Lecture plan</a><a href="#readings">Readings</a></div>
+    <div class="hand draft">Preliminary syllabus: not final, and it may change during the course.</div>
+  </div>
+  <div class="glance">
+    <div class="nums"><div><b>6</b><span>weeks</span></div><div><b>18</b><span>lectures × 2 h</span></div><div><b>48</b><span>contact hours</span></div></div>
+    <p style="font-size:15px;color:var(--soft);margin:14px 0 0">Plus one two-hour virtual discussion and Q&amp;A session each week. Attendance is optional; there is no mandatory textbook. Software: R or Stata. Dates, room and office hours will be announced.</p>
+    <div class="grade"><h3>How the grade is made (out of 30, with possible lode)</h3>
+      <div class="bar" role="img" aria-label="Final exam 60 percent, project 30 percent, participation 10 percent">
+        <div style="width:60%;background:var(--pen)">Final exam 60%</div>
+        <div style="width:30%;background:var(--red)">Project 30%</div>
+        <div style="width:10%;background:var(--soft)">10%</div>
+      </div>
+      <div class="legend">Individual final exam · group project (at most 3 students, each questioned individually) · substantive class participation</div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+ol.out{margin:12px 0 0;padding-left:22px}
+ol.out li{margin:6px 0}
+</style>
+<section id="outcomes"><div class="wrap two">
+  <div><h2>What you will learn</h2><ol class="out"><li>Map physical and transition drivers into market, credit, underwriting, liquidity, and sovereign risks.</li><li>Construct exposure measures and diagnose measurement error, selection, spatial aggregation, and disclosure biases.</li><li>Design and critique event studies, panel regressions, difference-in-differences, and instrumental-variable strategies.</li><li>Implement asset-pricing, credit-loss, catastrophe-loss, and financial-network models with defensible calibration and uncertainty analysis.</li><li>Separate first-round losses from endogenous contagion and assess insurance, collateral, and public balance-sheet channels.</li><li>Produce a reproducible empirical study and communicate its limitations and policy relevance.</li></ol></div>
+  <div><h2>Before you start</h2><p class="lead" style="color:var(--ink)">Students should know asset pricing, corporate finance, financial intermediation, probability, matrix algebra, regression, hypothesis testing and panel econometrics, and be able to clean data and estimate models in R. Methods are covered as needed for the applications, not as a full econometrics course.</p>
+  <p class="hand" style="font-size:24px">If "panel econometrics" makes you nervous, the weekly Q&amp;A sessions are there for exactly that.</p></div>
+</div></section>
+
+<style>
+.week{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(max-width:720px){.week{grid-template-columns:minmax(0,1fr)}}
+.wk .hand{font-size:24px}
+.wk h3{font-size:24px;margin:2px 0 6px}
+.wk p{margin:0;color:var(--soft);font-size:15px}
+.wk .mile{color:var(--red);font-weight:600;margin-top:8px}
+.lecs{display:grid;gap:8px}
+.lec{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.lec summary{cursor:pointer;display:flex;gap:14px;align-items:center;padding:12px 16px;min-height:52px;list-style:none}
+.lec summary::-webkit-details-marker{display:none}
+.lec summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--pen)}
+.lec[open] summary::after{content:"–"}
+.no{font-family:Fraunces,serif;font-size:22px;color:var(--pen);min-width:1.6em}
+.lt{font-weight:600}
+.lec dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:6px 14px;margin:0;padding:0 16px 16px}
+.lec dt{color:var(--soft);font-size:14px;padding-top:2px}
+.lec dd{margin:0}
+@media(max-width:560px){.lec dl{grid-template-columns:minmax(0,1fr)}.lec dt{padding-top:8px}}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tools button{font:inherit;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer}
+</style>
+<section id="plan"><div class="wrap">
+  <h2>Six weeks, eighteen lectures</h2>
+  <p class="lead">Open a lecture to see its question, theory, methods, application and preparation. Reading codes such as [R1] refer to the reading list below.</p>
+  <div class="tools"><button id="openall">Open all lectures</button><button id="closeall">Close all</button></div>
+  <div class="week"><div class="wk"><span class="hand">week 1</span><h3>Foundations</h3><p>Transmission, measurement, identification</p><p class="mile">Project: group formation and initial ideas</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">1</span><span class="lt">Climate shocks and financial transmission</span></summary>
+<dl><dt>Question</dt><dd>When does a climate shock become a financial loss, and when can it threaten financial stability?</dd><dt>Theory</dt><dd>Externalities and carbon pricing; discounted cash flow under persistent shocks; physical versus transition risk; hazard, exposure, vulnerability, adaptation, and non-stationarity.</dd><dt>Methods</dt><dd>Build a balance-sheet transmission map and a simple cash-flow valuation model. Compare parameter uncertainty, scenario sensitivity, and probabilistic risk.</dd><dt>Application</dt><dd>Trace an illustrative Italian flood and a carbon-price shock through firms, collateral, banks, insurers, and government; distinguish observed losses from hypothetical calibrations.</dd><dt>Preparation</dt><dd>Climate Finance [R1]; BCBS transmission channels [R21].</dd></dl></details><details class="lec"><summary><span class="no">2</span><span class="lt">Measuring hazards, emissions, and exposure</span></summary>
+<dl><dt>Question</dt><dd>Which measures capture economic exposure, and how do data choices affect estimated risk?</dd><dt>Theory</dt><dd>Production networks; operating location versus headquarters; emissions scopes; absolute emissions versus intensity; vulnerability conditional on adaptation.</dd><dt>Methods</dt><dd>Spatial joins, identifier matching, aggregation weights, missing-data diagnostics, classical and non-classical measurement error, and sensitivity to geographic resolution and normalization.</dd><dt>Application</dt><dd>Combine European emissions or sector data with regional hazards and a small financial-exposure sample.</dd><dt>Preparation</dt><dd>ECB/ESRB [R5], Section 3.1 (exposure metrics).</dd></dl></details><details class="lec"><summary><span class="no">3</span><span class="lt">Identification in climate finance</span></summary>
+<dl><dt>Question</dt><dd>How can researchers separate climate effects from trends, sorting, and anticipation?</dd><dt>Theory</dt><dd>Potential outcomes, treatment assignment, causal diagrams, adaptation, endogenous location choice, and counterfactual outcomes.</dd><dt>Methods</dt><dd>Panel fixed effects; event-time designs; difference-in-differences with staggered treatment and heterogeneous effects; placebo tests, pre-trends, clustered and spatial inference. Introduce IV relevance and exclusion through design critique.</dd><dt>Application</dt><dd>Design a regional flood study of firm outcomes. Assess hazard timing versus endogenous exposure, spillovers, concurrent shocks, and why insignificant pre-trends do not prove parallel trends.</dd><dt>Preparation</dt><dd>Before class, sketch a model for the flood design. Further methodology: Callaway and Sant’Anna [R9].</dd></dl></details></div></div><div class="week"><div class="wk"><span class="hand">week 2</span><h3>Financial markets</h3><p>Equities, news, bonds and property</p><p class="mile">Project proposal</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">4</span><span class="lt">Carbon-transition risk and equity pricing</span></summary>
+<dl><dt>Question</dt><dd>Do high-emission firms earn a risk premium, or do returns reflect preferences, sector composition, or unexpected news?</dd><dt>Theory</dt><dd>Stochastic discount factors, conditional factor pricing, transition exposure, investor preferences, expected returns versus realized repricing.</dd><dt>Methods</dt><dd>Portfolio sorts, factor-adjusted returns, Fama–MacBeth regressions, industry controls, and inference with persistent characteristics. Diagnose disclosure selection, look-ahead bias, and omitted risks.</dd><dt>Application</dt><dd>Reproduce a small carbon-return exercise with accessible data; compare emissions levels and intensity.</dd><dt>Preparation</dt><dd>Bolton and Kacperczyk [R2]. Competing evidence: Pástor, Stambaugh and Taylor [R18]; Aswani et al. [R19].</dd></dl></details><details class="lec"><summary><span class="no">5</span><span class="lt">Climate news, policy surprises, and hedging</span></summary>
+<dl><dt>Question</dt><dd>Can investors hedge climate news, and what identifies market responses to transition-policy announcements?</dd><dt>Theory</dt><dd>Intertemporal hedging demand as the motive for hedging news (Merton); cash-flow and discount-rate news; incomplete markets and basis risk.</dd><dt>Methods</dt><dd>News innovations, factor exposures, event-window abnormal returns, and regularized mimicking portfolios with time-ordered validation. Examine anticipation, confounding announcements, instability, and transaction costs.</dd><dt>Application</dt><dd>Analyze equity responses around a major EU climate-policy announcement and compare an announcement design with a climate-news hedge, a portfolio built to respond when news arrives rather than to predict it.</dd><dt>Preparation</dt><dd>Engle et al. [R3].</dd></dl></details><details class="lec"><summary><span class="no">6</span><span class="lt">Bonds, property, and climate-risk capitalization</span></summary>
+<dl><dt>Question</dt><dd>How do exposure and investor demand affect financing costs and collateral values?</dd><dt>Theory</dt><dd>Credit spreads, expected losses and risk premia; green investor clientele; hedonic pricing, beliefs, and long-horizon discounting.</dd><dt>Methods</dt><dd>Matched green/conventional bonds with issuer and maturity controls; hedonic panels or repeat-sales designs for property. Assess overlap, liquidity confounding, sorting, and limits to causal interpretation.</dd><dt>Application</dt><dd>Compare selected same-issuer bond pairs or property values across flood-exposure categories.</dd><dt>Preparation</dt><dd>[R1]. Further empirical reading: Baldauf et al. [R10].</dd></dl></details></div></div><div class="week"><div class="wk"><span class="hand">week 3</span><h3>Banking</h3><p>Credit risk, lending, bank stress tests</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">7</span><span class="lt">Climate-adjusted credit risk and collateral</span></summary>
+<dl><dt>Question</dt><dd>How do climate shocks change default probabilities, recoveries, and bank losses?</dd><dt>Theory</dt><dd>Structural default models, cash-flow constraints, collateral recovery, and correlated probability-of-default and loss-given-default responses.</dd><dt>Methods</dt><dd>Estimate a logit default model or calibrate a structural model; map scenarios into probability of default (PD), loss given default (LGD), and exposure at default (EAD). Compute expected losses and sensitivity to nonlinear damages and recoveries.</dd><dt>Application</dt><dd>Stress a sectoral corporate loan portfolio under flood damage and carbon-cost shocks. Distinguish accounting conventions from economic losses and note where insurance information is missing.</dd><dt>Preparation</dt><dd>Basel [R6].</dd></dl></details><details class="lec"><summary><span class="no">8</span><span class="lt">Bank lending and the real economy</span></summary>
+<dl><dt>Question</dt><dd>Do banks transmit climate shocks through credit supply, and which borrowers bear the adjustment?</dd><dt>Theory</dt><dd>Capital constraints, relationship lending, borrower substitution, and credit supply versus credit demand.</dd><dt>Methods</dt><dd>Matched bank–firm panels with borrower–time effects; exposure-by-post interactions; bank capitalization heterogeneity; relationship selection and treatment-specific trends. Explain the need for granular data.</dd><dt>Application</dt><dd>Evaluate a design connecting pre-shock bank exposures to post-disaster lending. Because loan-level registers are confidential, we work with a synthetic matched bank–firm panel.</dd><dt>Preparation</dt><dd>Cortés and Strahan [R11].</dd></dl></details><details class="lec"><summary><span class="no">9</span><span class="lt">Bank climate stress testing</span></summary>
+<dl><dt>Question</dt><dd>How much capital is at risk under alternative pathways, and what can a stress test establish?</dd><dt>Theory</dt><dd>Scenario-conditioned solvency, static versus dynamic balance sheets, credit migration, and capital adequacy.</dd><dt>Methods</dt><dd>Map sectoral/regional scenario variables into losses, income, risk-weighted assets, and capital ratios. Compare horizons and management responses; propagate model uncertainty, and discuss why scenarios do not come with probabilities.</dd><dt>Application</dt><dd>Construct a stylized European bank stress test with public balance sheets and NGFS scenario inputs. Compare orderly transition, disorderly transition, and high-physical-risk narratives.</dd><dt>Preparation</dt><dd>Acharya et al. [R20]; [R5], Sections 3.2–3.3; [R6]; [R7].</dd></dl></details></div></div><div class="week"><div class="wk"><span class="hand">week 4</span><h3>Insurance</h3><p>Catastrophe losses, protection gaps, risk transfer</p><p class="mile">Project data and design checkpoint</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">10</span><span class="lt">Catastrophe losses and non-stationary tails</span></summary>
+<dl><dt>Question</dt><dd>How can insurers quantify rare, correlated losses when the historical distribution may change?</dd><dt>Theory</dt><dd>Risk pooling, spatial dependence, frequency–severity models, vulnerability curves, and diversification limits.</dd><dt>Methods</dt><dd>Compound Poisson models, Monte Carlo aggregation, peaks-over-threshold generalized Pareto tails, bootstrap intervals, threshold sensitivity, and dependence scenarios.</dd><dt>Application</dt><dd>Estimate flood or storm loss distributions from a public loss series. Compare value at risk and expected shortfall under historical and adjusted hazard assumptions.</dd><dt>Preparation</dt><dd>Instructor catastrophe note. Further methodology: Davison and Smith [R12], selected sections.</dd></dl></details><details class="lec"><summary><span class="no">11</span><span class="lt">Insurance supply and the protection gap</span></summary>
+<dl><dt>Question</dt><dd>Why can insurance become expensive or unavailable, and how does underinsurance affect financial resilience?</dd><dt>Theory</dt><dd>Adverse selection, moral hazard, insurer capital constraints, premium regulation, adaptation incentives, and insurance demand.</dd><dt>Methods</dt><dd>Panel models of premiums, take-up, and exit; difference-in-differences around coverage or pricing reforms; selection into coverage and heterogeneous effects. Separate insured from total economic losses.</dd><dt>Application</dt><dd>Examine regional protection gaps and implications for households, collateral, and bank recovery.</dd><dt>Preparation</dt><dd>Commission insurance resource [R8] and [R5], executive summary (insurance protection gap). Further theory: Ibragimov et al. [R14].</dd></dl></details><details class="lec"><summary><span class="no">12</span><span class="lt">Reinsurance, catastrophe bonds, and public risk sharing</span></summary>
+<dl><dt>Question</dt><dd>Who ultimately bears tail risk, and when does risk transfer reduce or relocate vulnerability?</dd><dt>Theory</dt><dd>Optimal insurance, layered contracts, reinsurance counterparty risk, insurance-linked securities, basis risk, and contingent fiscal liabilities.</dd><dt>Methods</dt><dd>Price a stylized catastrophe layer using simulated losses and attachment/exhaustion points; model triggers and basis risk.</dd><dt>Application</dt><dd>Compare indemnity and parametric coverage for a stylized Italian regional pool; stress reinsurance capacity, investor withdrawals, and a public backstop.</dd><dt>Preparation</dt><dd>Instructor risk-transfer case; Froot [R13], selected sections.</dd></dl></details></div></div><div class="week"><div class="wk"><span class="hand">week 5</span><h3>Systemic risk</h3><p>Networks, fire sales, macro-financial feedback</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">13</span><span class="lt">Financial networks and climate contagion</span></summary>
+<dl><dt>Question</dt><dd>When do climate losses spread to institutions with little initial exposure?</dd><dt>Theory</dt><dd>Interbank liabilities, limited liability, clearing payments, default contagion, and mark-to-market distress propagation.</dd><dt>Methods</dt><dd>Implement an Eisenberg–Noe-style clearing model; compare its assumptions with DebtRank-type propagation. Examine buffers, concentration, network reconstruction uncertainty, and conditions for a clearing solution.</dd><dt>Application</dt><dd>Shock a small synthetic network calibrated to public bank aggregates. Decompose direct and incremental contagion losses across network structures.</dd><dt>Preparation</dt><dd>Battiston et al. [R4]. Further model foundations: Eisenberg and Noe [R15].</dd></dl></details><details class="lec"><summary><span class="no">14</span><span class="lt">Overlapping portfolios, fire sales, and non-banks</span></summary>
+<dl><dt>Question</dt><dd>Can common exposures generate systemic losses without direct contractual links?</dd><dt>Theory</dt><dd>Leverage targeting, redemptions, liquidity mismatch, overlapping holdings, and endogenous price impact.</dd><dt>Methods</dt><dd>Institution–asset matrices; iterative sales, price impact, and balance-sheet adjustment. Compare linear/nonlinear impact and alternative liquidation rules.</dd><dt>Application</dt><dd>Simulate climate repricing in a stylized bank–insurer–fund system. Measure amplification and cash-buffer effects.</dd><dt>Preparation</dt><dd>[R5], executive summary (amplification channels) and Section 3.3; instructor fire-sale notebook; Greenwood et al. [R16], selected model sections.</dd></dl></details><details class="lec"><summary><span class="no">15</span><span class="lt">Macro-financial feedback and the sovereign nexus</span></summary>
+<dl><dt>Question</dt><dd>How do losses, credit contraction, insurance gaps, and fiscal responses reinforce one another?</dd><dt>Theory</dt><dd>Financial accelerator, bank–sovereign feedback, disaster-related fiscal liabilities, and adaptation investment.</dd><dt>Methods</dt><dd>Panel local projections for disaster responses: shock normalization, controls, anticipation, and inference. Contrast estimated impulse responses with a small calibrated structural feedback system.</dd><dt>Application</dt><dd>Compare output, lending, and sovereign financing after disaster episodes. Add reconstruction costs and uninsured losses to the system without double counting transfers and resource losses.</dd><dt>Preparation</dt><dd>[R5], Section 3.1.1.3 (sovereigns), and instructor macro-financial note. Further methodology: Jordà [R17].</dd></dl></details></div></div><div class="week"><div class="wk"><span class="hand">week 6</span><h3>Regulation and research</h3><p>Prudential policy, research clinic, project presentations</p><p class="mile">Written report due after Lecture 18</p></div>
+<div class="lecs"><details class="lec"><summary><span class="no">16</span><span class="lt">Disclosure, supervision, and macroprudential policy</span></summary>
+<dl><dt>Question</dt><dd>Which interventions address information failures and systemic externalities, and how can their effects be evaluated?</dd><dt>Theory</dt><dd>Information asymmetry, prudential externalities, risk-based capital, supervisory governance, and financial-resilience versus environmental objectives.</dd><dt>Methods</dt><dd>Evaluate interventions using timing, thresholds, and comparison groups. Compare capital shortfalls, concentration limits, and insurance measures under alternative behavioral responses.</dd><dt>Application</dt><dd>Design an EU policy evaluation with a dated disclosure rule or supervisory intervention. Treatment assignment depends on the rule’s scope, dates, exemptions, and enforcement; we also assess leakage and credit-allocation effects.</dd><dt>Preparation</dt><dd>Basel [R6] and ECB/ESRB [R5], Chapter 4 (policy considerations).</dd></dl></details><details class="lec"><summary><span class="no">17</span><span class="lt">Research frontiers and project clinic</span></summary>
+<dl><dt>Question</dt><dd>Which findings survive adaptation, changing beliefs, model uncertainty, and data limitations?</dd><dt>Theory</dt><dd>Ambiguity, learning, endogenous adaptation, compound hazards, and climate–nature interactions.</dd><dt>Methods</dt><dd>Alternative exposure definitions, time-ordered validation, falsification, sensitivity bounds, and uncertainty decomposition. Distinguish machine-learning prediction from causal identification.</dd><dt>Application</dt><dd>Each group defends its estimand or scenario target, main result, validation exercise, and strongest remaining threat. Peer review connects findings to a financial mechanism.</dd><dt>Preparation</dt><dd>[R1] and methodological notes.</dd></dl></details><details class="lec"><summary><span class="no">18</span><span class="lt">Student research presentations and synthesis</span></summary>
+<dl><dt>Question</dt><dd>What does the evidence imply for financial stability, and how far can it be generalized?</dd><dt>Theory</dt><dd>Integrate asset pricing, banking, insurance, and systemic externalities; private risk mitigation versus system resilience.</dd><dt>Methods</dt><dd>Present identification or calibration assumptions, uncertainty, robustness, and reproducibility. Individual questioning assesses understanding of the complete analysis.</dd><dt>Application</dt><dd>Student project presentations, peer critique, and comparison of evidence across sectors; formulate a feasible next research step.</dd><dt>Preparation</dt><dd>Final slides and reproducibility checklist. Submission deadlines: see Section 3.</dd></dl></details></div></div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:18px}
+.proj div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.proj h3{font-size:19px;margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:22px}
+.steps div{border-top:5px solid var(--pen);padding-top:6px;font-size:14px}
+.steps b{display:block;font-family:Fraunces,serif;font-size:16px}
+@media(max-width:720px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="project"><div class="wrap">
+  <h2>The empirical project</h2>
+  <p class="lead">In groups of at most three, students investigate a focused climate-finance question that links an economic mechanism to empirical analysis. Partial replication with a justified extension is welcome. Projects may be descriptive, predictive, causal or simulation-based, and each must say clearly what its evidence can and cannot establish.</p>
+  <div class="steps">
+    <div><b>Week 1</b>Question and data feasibility</div><div><b>Week 2</b>Mechanism and design</div><div><b>Week 3</b>Data audit, first analysis</div><div><b>Week 4</b>Results</div><div><b>Week 5</b>Robustness</div><div style="border-color:var(--red)"><b>Week 6</b>Presentation and report</div>
+  </div>
+  <div class="proj">
+    <div><h3>Suggested tracks</h3>Carbon exposure and returns · climate-adjusted credit losses · catastrophe insurance and protection gaps · climate shocks in financial networks.</div>
+    <div><h3>Deliverables</h3>A concise report, a presentation, reproducible code and data sources. The written report is due after the Lecture 18 presentations.</div>
+    <div><h3>How it is judged</h3>Question clarity, theory, data quality, credibility of identification or model, quantitative execution, interpretation, reproducibility and communication.</div>
+  </div>
+</div></section>
+
+<style>
+.refs{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.refs li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 4.2em;position:relative;font-size:15.5px}
+.rk{position:absolute;left:12px;top:12px;font-weight:700;color:var(--pen)}
+.data{columns:2 18em;padding-left:20px;margin:12px 0 0}
+.data li{margin:4px 0;break-inside:avoid}
+</style>
+<section id="readings"><div class="wrap">
+  <h2>Readings</h2>
+  <p class="lead">Lecture preparation uses selected sections rather than whole papers. Items marked as further reading are optional unless specific sections are assigned. There is no mandatory textbook.</p>
+  <ul class="refs"><li><span class="rk">R1</span> Giglio, S., Kelly, B., and Stroebel, J. (2021). <em>Climate Finance</em>. Annual Review of Financial Economics, 13, 15–36. <a href="https://www.nber.org/papers/w28226">Working-paper access</a>. Overview for Lectures 1, 4–6, and 17.</li><li><span class="rk">R2</span> Bolton, P., and Kacperczyk, M. (2021). <em>Do Investors Care about Carbon Risk?</em> Journal of Financial Economics, 142(2), 517–549. <a href="https://www.nber.org/papers/w26968">Working-paper access</a>. Core for Lecture 4; discuss competing explanations of return patterns.</li><li><span class="rk">R3</span> Engle, R. F., Giglio, S., Kelly, B., Lee, H., and Stroebel, J. (2020). <em>Hedging Climate Change News</em>. Review of Financial Studies, 33(3), 1184–1216. <a href="https://www.nber.org/papers/w25734">Working-paper access</a>. Core for Lecture 5.</li><li><span class="rk">R4</span> Battiston, S., Mandel, A., Monasterolo, I., Schütze, F., and Visentin, G. (2017). <em>A Climate Stress-Test of the Financial System</em>. Nature Climate Change, 7, 283–288. <a href="https://www.nature.com/articles/nclimate3255">Publisher page</a>. Core for Lecture 13.</li><li><span class="rk">R5</span> ECB/ESRB (2023). <em>Towards Macroprudential Frameworks for Managing Climate Risk</em>. <a href="https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr231218_1 6b3bea9532.en.html">Official report announcement and access</a>. Selected sections only, as listed under each lecture: Section 3.1 (exposure metrics), Sections 3.2–3.3 (risk metrics and scenario analysis), Chapter 4 (policy). Chapter 5 (nature-related risks) is optional.</li><li><span class="rk">R6</span> Basel Committee on Banking Supervision (2022). <em>Principles for the Effective Management and Supervision of Climate-Related Financial Risks</em>. <a href="https://www.bis.org/bcbs/publ/d532.pdf">Official June 2022 document</a>. Lectures 7, 9, and 16; distinguish principles from local implementation.</li><li><span class="rk">R7</span> NGFS. <em>Climate Scenarios for Central Banks and Supervisors</em>: documentation for the release used in class. <a href="https://www.ngfs.net/">Official source</a>. Lecture 9; note the model, scenario, variables, and units you use, and the known limits of physical-damage estimates.</li><li><span class="rk">R8</span> European Commission. <em>Insurance of Climate-Related Disasters</em>. <a href="https://finance.ec.europa.eu/banking/insurance/insurance-climate-related-disasters_en">Official thematic resource</a>. Lectures 11–12; policy proposals and adopted measures.</li><li><span class="rk">R9</span> Callaway, B., and Sant’Anna, P. H. C. (2021). <em>Difference-in-Differences with Multiple Time Periods</em>. Journal of Econometrics, 225(2), 200–230. <a href="https://doi.org/10.1016/j.jeconom.2020.12.001">Publisher link</a>. Further methodology for Lecture 3 and empirical projects; treatment timing, heterogeneous effects, and inference.</li><li><span class="rk">R10</span> Baldauf, M., Garlappi, L., and Yannelis, C. (2020). <em>Does Climate Change Affect Real Estate Prices? Only If You Believe In It</em>. Review of Financial Studies, 33(3), 1256–1295. <a href="https://doi.org/10.1093/rfs/hhz073">Publisher link</a>. Further empirical reading for Lecture 6; beliefs, sorting, and housing valuation.</li><li><span class="rk">R11</span> Cortés, K. R., and Strahan, P. E. (2017). <em>Tracing Out Capital Flows: How Financially Integrated Banks Respond to Natural Disasters</em>. Journal of Financial Economics, 125(1), 182–199. <a href="https://doi.org/10.1016/j.jfineco.2017.04.011">Publisher link</a>. Selected sections for Lecture 8; distinguish disaster-driven credit demand from supply responses in connected markets.</li><li><span class="rk">R12</span> Davison, A. C., and Smith, R. L. (1990). <em>Models for Exceedances Over High Thresholds</em>. Journal of the Royal Statistical Society: Series B (Methodological), 52(3), 393–425. <a href="https://doi.org/10.1111/j.2517-6161.1990.tb01796.x">Publisher link</a>. Further methodology for Lecture 10; generalized Pareto modelling, thresholds, and model checking.</li><li><span class="rk">R13</span> Froot, K. A. (2001). <em>The Market for Catastrophe Risk: A Clinical Examination</em>. Journal of Financial Economics, 60(2–3), 529–571. <a href="https://www.nber.org/papers/w8110">Working-paper access</a>. Selected sections for Lecture 12; reinsurance pricing and constraints on risk-bearing capacity.</li><li><span class="rk">R14</span> Ibragimov, R., Jaffee, D., and Walden, J. (2009). <em>Nondiversification Traps in Catastrophe Insurance Markets</em>. Review of Financial Studies, 22(3), 959–993. <a href="https://doi.org/10.1093/rfs/hhn021">Publisher link</a>. Further theory for Lectures 10–11; heavy tails, limited liability, and insurance supply.</li><li><span class="rk">R15</span> Eisenberg, L., and Noe, T. H. (2001). <em>Systemic Risk in Financial Systems</em>. Management Science, 47(2), 236–249. <a href="https://doi.org/10.1287/mnsc.47.2.236.9835">Publisher link</a>. Further model foundations for Lecture 13; clearing payments and default contagion.</li><li><span class="rk">R16</span> Greenwood, R., Landier, A., and Thesmar, D. (2015). <em>Vulnerable Banks</em>. Journal of Financial Economics, 115(3), 471–485. <a href="https://www.nber.org/papers/w18537">Working-paper access</a>. Selected model sections for Lecture 14; leverage adjustment, common exposures, and fire-sale spillovers.</li><li><span class="rk">R17</span> Jordà, Ò. (2005). <em>Estimation and Inference of Impulse Responses by Local Projections</em>. American Economic Review, 95(1), 161–182. <a href="https://doi.org/10.1257/0002828053828518">Publisher link</a>. Further methodology for Lecture 15; impulse responses and inference. A climate application still requires a separate identification argument.</li><li><span class="rk">R18</span> Pástor, Ľ., Stambaugh, R. F., and Taylor, L. A. (2022). <em>Dissecting Green Returns</em>. Journal of Financial Economics, 146(2), 403–424. <a href="https://www.nber.org/papers/w28940">Working-paper access</a>. Core for Lecture 4; realized returns versus expected returns when climate concerns rise unexpectedly.</li><li><span class="rk">R19</span> Aswani, J., Raghunandan, A., and Rajgopal, S. (2024). <em>Are Carbon Emissions Associated with Stock Returns?</em> Review of Finance, 28(1), 75–106. <a href="https://academic.oup.com/rof/article-abstract/28/1/75/7100359">Publisher link</a>. Core for Lecture 4; disclosed versus vendor-estimated emissions, and levels versus intensity.</li><li><span class="rk">R20</span> Acharya, V. V., Berner, R., Engle, R., Jung, H., Stroebel, J., Zeng, X., and Zhao, Y. (2023). <em>Climate Stress Testing</em>. Annual Review of Financial Economics, 15, 291–326. <a href="https://www.nber.org/papers/w31097">Working-paper access</a>. Core for Lecture 9; scenario design, model limitations, and market-based alternatives.</li><li><span class="rk">R21</span> Basel Committee on Banking Supervision (2021). <em>Climate-Related Risk Drivers and Their Transmission Channels</em>. April. <a href="https://www.bis.org/bcbs/publ/d517.pdf">Official document</a>. Lecture 1; physical and transition drivers mapped into credit, market, liquidity, and operational risk.</li></ul>
+  <h3 style="font-size:24px;margin-top:34px">Optional background and policy context</h3>
+  <p class="lead" style="margin-bottom:0">Accessible context and discussion prompts; not the technical core of the course.</p>
+  <ul class="refs"><li><span class="rk">B1</span> Brunetti, C., Crosignani, M., Dennis, B., Kotta, G., Morgan, D. P., Shin, C., and Zer, I. (2024). <em>Climate-Related Financial Stability Risks for the United States: Methods and Applications</em>. Federal Reserve Bank of New York Economic Policy Review, 30(1), 1–37. <a href="https://doi.org/10.59576/epr.30.1.1-37">Published article</a>. Optional overview of modelling approaches and limitations, supporting Lectures 1 and 17.</li><li><span class="rk">B2</span> Brunetti, C., Dennis, B., Kotta, G., and Smith, A. (2023). <em>Analyzing State Resilience to Climate Change</em>. FEDS Notes, September 7. Board of Governors of the Federal Reserve System. <a href="https://www.federalreserve.gov/econres/notes/feds-notes/analyzing-state-resilience-to-climate-change-20230907.html">Official article</a>. Optional context for Lectures 11 and 15: disaster-loss sharing, insurance, and public finances.</li><li><span class="rk">B3</span> Brunetti, C., Dennis, B., Kotta, G., and Norris, C. C. (2024). <em>Climate-related Physical Risks and the Financial Sector</em>. Handbook chapter manuscript (November 2024), available from the instructor. Optional context for Lectures 1 and 11: physical risks, protective mechanisms, and forward-looking limitations of historical evidence.</li></ul>
+</div></section>
+
+<section id="data"><div class="wrap">
+  <h2>Data you can use</h2>
+  <p class="lead">Commercial emissions, securities, holdings and catastrophe datasets are not required. Free public sources include:</p>
+  <ul class="data"><li><a href="https://www.eea.europa.eu/">European Environment Agency</a> · emissions and environmental indicators</li><li><a href="https://cds.climate.copernicus.eu/">Copernicus Climate Data Store</a> · climate variables and reanalysis data</li><li><a href="https://ec.europa.eu/eurostat">Eurostat</a> · regional aggregates</li><li><a href="https://data.ecb.europa.eu/">ECB Data Portal</a> · financial aggregates</li><li><a href="https://www.bancaditalia.it/statistiche/">Bank of Italy statistics</a> · regional and financial data</li><li><a href="https://www.eba.europa.eu/">EBA</a> · bank transparency and risk data</li><li><a href="https://www.eiopa.europa.eu/">EIOPA</a> · insurance statistics and protection-gap resources</li><li><a href="https://www.ngfs.net/">NGFS</a> · climate scenarios for central banks and supervisors</li></ul>
+</div></section>
+
+<style>
+footer{border-top:2px dashed var(--line);padding:28px 0 40px;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap">
+  <div><a href="index.html">Celso Brunetti</a> · Department of Economics and Finance, University of Rome Tor Vergata · celso.brunetti@uniroma2.it</div>
+  <div class="hand" style="font-size:20px">Forecast for this course: 100% chance of tail risk.</div>
+</div></footer>
+
+<script>
+{
+const all=()=>document.querySelectorAll("details.lec");
+document.getElementById("openall").addEventListener("click",()=>all().forEach(d=>d.open=true));
+document.getElementById("closeall").addEventListener("click",()=>all().forEach(d=>d.open=false));
+}
+</script>
+<script data-goatcounter="https://celsobrunetti.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

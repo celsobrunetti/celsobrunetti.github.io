@@ -117,6 +117,7 @@ nav a:hover{background:var(--grid)}
 .course{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
 .course .when{color:var(--soft);font-size:14px}
 .course.now{border:2px solid var(--pen)}
+.course h3 a{color:var(--ink)}.cbtn{display:inline-block;margin-top:12px;background:var(--pen);color:#fff;text-decoration:none;font-weight:600;border-radius:10px;padding:10px 14px}
 .course .h{font-family:Caveat,cursive;color:var(--red);font-size:22px;line-height:1.1;margin-top:8px}
 </style>
 <section id="teaching"><div class="wrap">
@@ -257,7 +258,7 @@ fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
 draw();
 
 const C=[
- ["Climate Risk and Financial Stability","University of Rome Tor Vergata · M.Sc. in Finance and Banking (6 CFU)","2026/27","Slides, problem sets and exam info coming soon.",true],
+ ["Climate Risk and Financial Stability","University of Rome Tor Vergata · M.Sc. in Finance and Banking (6 CFU)","2026/27","",true,"climate-risk.html"],
  ["Introductory Financial Econometrics","Bocconi University · undergraduate, co-taught with C. A. Favero","2017/18"],
  ["Financial Risk Management","Johns Hopkins · M.Sc. in Finance","2003 – 2011"],
  ["Derivatives","Johns Hopkins · M.Sc. in Finance","2003 – 2011"],
@@ -266,7 +267,7 @@ const C=[
  ["Equity Derivatives; Bonds and the Term Structure","University of Edinburgh · M.Sc. in Financial Mathematics","1998 – 2000"],
  ["Futures and Options; International Business","University of Edinburgh · MBA and undergraduate","1998 – 2000"]
 ];
-document.getElementById("courses").innerHTML=C.map(c=>`<div class="course${c[4]?" now":""}"><h3>${esc(c[0])}</h3><div>${esc(c[1])}</div><div class="when">${esc(c[2])}</div>${c[3]?`<div class="h">${esc(c[3])}</div>`:""}</div>`).join("");
+document.getElementById("courses").innerHTML=C.map(c=>`<div class="course${c[4]?" now":""}"><h3>${c[5]?`<a href="${esc(c[5])}">${esc(c[0])}</a>`:esc(c[0])}</h3><div>${esc(c[1])}</div><div class="when">${esc(c[2])}</div>${c[3]?`<div class="h">${esc(c[3])}</div>`:""}${c[5]?`<a class="cbtn" href="${esc(c[5])}">Course page &amp; preliminary syllabus →</a>`:""}</div>`).join("");
 
 const W=[
  ["Heteroskedasticity","When your errors have mood swings, and the mood depends on the regressors."],
