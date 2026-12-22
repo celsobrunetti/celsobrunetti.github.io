@@ -107,7 +107,7 @@ nav a:hover{background:var(--grid)}
 </style>
 <section id="research"><div class="wrap">
   <h2>Research</h2>
-  <p class="lead">Work in progress, recent working papers and published papers. Filter by topic. Click a title to read the abstract: published papers link to the journal, working papers to SSRN.</p>
+  <p class="lead">Work in progress, recent working papers, published papers and other papers. Filter by topic. Click a title to read the abstract: published papers link to the journal, working papers to SSRN.</p>
   <div class="filters" id="filters" role="group" aria-label="Filter papers by topic"></div>
   <div id="papers"></div>
 </div></section>
@@ -237,9 +237,12 @@ const P=[
  ["wp","Bayesian Semi-Non-Negative Matrix Factorization: A Technique for Estimating Bank Holdings and Systemic Risk","J. Harris, S. Mankad","Working paper","",["fs","bank"],"","3246216"],
  ["wip","Climate Risk Networks and Banks' Exposures","B. Dennis, G. Kotta, C. Norris","Work in progress","",["cl","net","bank"]],
  ["wip","Forecasting Bank Stress Tests","J. Harris, S. Mankad","Work in progress","",["fs","bank"]],
- ["wip","Estimating Kyle's Model","G. Trovato, T. Tuzun","Work in progress","",["mic"]]
+ ["wip","Estimating Kyle's Model","G. Trovato, T. Tuzun","Work in progress","",["mic"]],
+ ["old","Asset Prices and Asset Correlations in Illiquid Markets","A. Caldarera","Mimeo","2005",["vol","mic"],"","625184"],
+ ["old","Range-based Covariance Estimation: The Co-Range","P. M. Lildholdt","Mimeo","2005",["vol"],"","296875"],
+ ["old","Relative Efficiency of Return- and Range-Based Volatility Estimators","P. M. Lildholdt","Mimeo","2005",["vol"]]
 ];
-const G=[["wip","Work in progress"],["wp","Recent working papers"],["pub","Published papers"],["oth","Other publications, book chapters and policy notes"]];
+const G=[["wip","Work in progress"],["wp","Recent working papers"],["pub","Published papers"],["oth","Other publications, book chapters and policy notes"],["old","Other papers"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cur="all";
 const fl=document.getElementById("filters");
